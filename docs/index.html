@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Education cohort operations dashboard domain engine for attendance, course capacity, and risk signals.">
+  <title>Education Command Center</title>
+  <style>
+    :root{color-scheme:dark;font-family:Inter,system-ui,sans-serif;background:#07111f;color:#e7eef8}body{margin:0;background:radial-gradient(circle at 12% 8%,#183e54 0,transparent 30rem),#07111f}main{max-width:980px;margin:auto;padding:56px 24px}.eyebrow{color:#5ce1c4;text-transform:uppercase;letter-spacing:.14em;font-size:.8rem;font-weight:700}h1{font-size:clamp(2.4rem,6vw,4.4rem);line-height:1.04;margin:16px 0}.lead{max-width:680px;color:#b5c5d8;font-size:1.15rem;line-height:1.7}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px;margin:36px 0}.card{background:#0d1d2e;border:1px solid #20354a;border-radius:16px;padding:22px}.card h2{color:#71e6cf;font-size:1.1rem}.card p{color:#b5c5d8;line-height:1.6}.pill{display:inline-block;border:1px solid #275b5c;border-radius:999px;padding:7px 12px;color:#85ead4;font-size:.86rem}a{color:#7dc8ff}footer{color:#90a4ba;margin-top:32px;font-size:.9rem}
+  </style>
+</head>
+<body><main>
+  <div class="eyebrow">Education operations ? Go domain engine</div>
+  <h1>One clear view of learner operations.</h1>
+  <p class="lead">Aggregate cohort attendance and course capacity into actionable signals. This deterministic, offline library gives education teams a concise operational snapshot without storing student records.</p>
+  <span class="pill">Attendance ? Capacity ? Risk</span>
+  <section class="grid" aria-label="Capabilities">
+    <article class="card"><h2>Cohort attendance</h2><p>Summarizes learner counts and present, absent, and excused sessions. Excused sessions stay outside the attendance-rate denominator.</p></article>
+    <article class="card"><h2>Course capacity</h2><p>Shows enrollment, seats remaining, utilization, full courses, and overbooking so capacity pressure stays visible.</p></article>
+    <article class="card"><h2>Risk signals</h2><p>Flags low cohort attendance and repeated learner absences alongside course capacity warnings and critical overbooking.</p></article>
+  </section>
+  <p>Run locally: <code>go run ./cmd/demo</code> ? Validate: <code>go test ./...</code></p>
+  <p><a href="architecture.md">Architecture notes</a> ? <a href="https://github.com/simoouahbiGHALINOA/eco-education-command-center">Source repository</a> ? <a href="chat.html">Project chat</a></p>
+  <footer>Operational indicators are policy defaults, not diagnoses. Review thresholds and protect student data in the calling system.</footer>
+</main></body>
+</html>
