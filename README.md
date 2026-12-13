@@ -75,13 +75,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌿 Project and live website
+## 🎓 📚 🎛️ 📊 🧰 🥨 🦊 Education Command Center
 
-**Education Command Center** - Go education command center aggregating cohort attendance, course capacity, and actionable learner risk signals.
+**About:** Go education command center aggregating cohort attendance, course capacity, and actionable learner risk signals.
 
 🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-education-command-center/](https://simoouahbighalinoa.github.io/eco-education-command-center/)
 
-🌍 This repository is part of ECO-SYS. Developers, researchers, educators, and community members are invited to explore the project, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
 
 ✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
